@@ -1,0 +1,88 @@
+/* FUNDO */
+.page {
+  min-height: 100vh;
+  padding: 40px 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-family: 'Segoe UI', sans-serif;
+
+  background: linear-gradient(
+      rgba(252, 250, 247, 0.9),
+      rgba(75, 70, 64, 0.6)
+    ),
+    url('/homegato.png') no-repeat center center;
+
+  background-size: cover;
+}
+
+/* HEADER */
+.page-header {
+  width: 100%;
+  max-width: 800px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  font-family: 'Cinzel', serif;
+  color: #db631d;
+}
+
+/* TABELA CARD */
+.table-wrapper {
+  width: 100%;
+  max-width: 800px;
+
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  padding: 20px;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* TABELA */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  color: #db631d;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+/* BOTÕES */
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+
+  background: #db631d;
+  color: white;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #b94e12;
+}
+
+/* AÇÕES */
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+

@@ -1,56 +1,140 @@
-.form-card {
-
-  max-width: 560px;
-
-  background: #fff;
-
-  border-radius: 16px;
-
-  padding: 20px;
-
-  box-shadow: 0 6px18px rgba(0,0,0,.06);
-
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.field {
+/* FUNDO PADRÃO (IGUAL LOGIN, SEM IMAGEM) */
+.page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+
+  background: linear-gradient(
+      rgba(252, 250, 247, 0.85),
+      rgba(34, 29, 25, 0.6)
+    ),
+    url('/homegato.png') no-repeat center center fixed;
+
+  background-size: cover;
 
   display: flex;
-
   flex-direction: column;
-
-  margin-bottom: 16px;
-
-}
-
-.checkbox-field {
-
-  display: flex;
-
   align-items: center;
-
-  gap: 8px;
-
-  margin-bottom: 16px;
-
 }
 
+/* TÍTULOS */
+h2 {
+  font-family: 'Cinzel', serif;
+  color: #fff;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+/* CARD PADRÃO */
+.form-card,
+.table-wrapper {
+  width: 100%;
+  max-width: 700px;
+
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  padding: 25px;
+
+  box-shadow: 0 15px 35px rgba(102, 49, 14, 0.4);
+}
+
+/* CAMPOS */
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+/* INPUT */
 input[type="text"] {
-
   padding: 12px;
-
-  border: 1px solid #ccc;
-
   border-radius: 10px;
-
+  border: 1px solid #bb9185;
 }
 
+/* CHECKBOX */
+.checkbox-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+/* FOCO INPUT */
+input:focus {
+  outline: none;
+  border: 2px solid #8B4513;
+  box-shadow: 0 0 5px rgba(218, 100, 15, 0.7);
+}
+
+/* BOTÕES */
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+
+  background: #db631d;
+  color: white;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #b94e12;
+}
+
+/* AÇÕES */
 .actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* HEADER LISTA */
+.page-header {
+  width: 100%;
+  max-width: 700px;
 
   display: flex;
-
-  gap: 10px;
-
-  flex-wrap: wrap;
-
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
 }
- 
+
+/* TABELA */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  color: #db631d;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .form-card,
+  .table-wrapper {
+    padding: 20px;
+  }
+}

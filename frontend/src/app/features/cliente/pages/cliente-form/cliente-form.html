@@ -1,0 +1,29 @@
+<section class="page">
+  <div class="form-card">
+    <h2>{{ id ? 'Editar cliente' : 'Novo cliente' }}</h2>
+
+    <form [formGroup]="form" (ngSubmit)="save()">
+
+      <div class="field">
+        <label>Nome</label>
+        <input type="text" formControlName="nome" />
+      </div>
+
+      <div class="field">
+        <label>Endereço</label>
+        <input type="text" formControlName="endereco" />
+      </div>
+
+      <div class="field">
+        <label>Telefone</label>
+        <input type="text" formControlName="telefone" />
+      </div>
+
+      <div class="actions">
+        <button type="submit">Salvar</button>
+        <button type="button" (click)="cancelar()">Cancelar</button>
+      </div>
+
+    </form>
+  </div>
+</section>
