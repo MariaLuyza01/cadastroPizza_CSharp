@@ -234,3 +234,4 @@ C:\Users\RAM3JVL\OneDrive - Bosch Group\repositorio01\CSharp\BoschPizza\backend\
 C:\Users\RAM3JVL\OneDrive - Bosch Group\repositorio01\CSharp\BoschPizza\backend\obj\Debug\net8.0\backend.pdb
 C:\Users\RAM3JVL\OneDrive - Bosch Group\repositorio01\CSharp\BoschPizza\backend\obj\Debug\net8.0\backend.genruntimeconfig.cache
 C:\Users\RAM3JVL\OneDrive - Bosch Group\repositorio01\CSharp\BoschPizza\backend\obj\Debug\net8.0\ref\backend.dll
+C:\Users\RAM3JVL\OneDrive - Bosch Group\repositorio01\CSharp\BoschPizza\backend\obj\Debug\net8.0\backend.sourcelink.json

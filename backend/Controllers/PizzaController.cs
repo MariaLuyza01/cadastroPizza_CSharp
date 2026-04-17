@@ -13,7 +13,7 @@ namespace BoschPizza.Controllers;
 //Definir a rota base do controller
 //[controller] será substituido por "pizza" porque o nome base é PizzaController 
 [Route("[controller]")]
-[Authorize]
+//[Authorize]
 public class PizzaController : ControllerBase
 {
 

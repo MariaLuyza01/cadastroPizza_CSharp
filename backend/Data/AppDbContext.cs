@@ -1,4 +1,5 @@
 using BoschPizza.Models;
+using backend.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace BoschPizza.Data;
@@ -15,5 +16,7 @@ public class AppDbContext : DbContext
     public DbSet<UserLogin> UserLogins { get; set; }
 
     public DbSet<Cliente> Clientes { get; set; }
+
+    public DbSet<User> Users { get; set; }
 
 }
